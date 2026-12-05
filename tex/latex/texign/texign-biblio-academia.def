@@ -44,6 +44,19 @@
   volume  = {vol\adddot},
   nodate  = {f\adddot\addnbspace a\adddot},
   urlseen = {},
+  % month names in lower case, which older biblatex (Debian 12) capitalises
+  january = {ianuarie},
+  february = {februarie},
+  march = {martie},
+  april = {aprilie},
+  may = {mai},
+  june = {iunie},
+  july = {iulie},
+  august = {august},
+  september = {septembrie},
+  october = {octombrie},
+  november = {noiembrie},
+  december = {decembrie},
 }
 \DeclareFieldFormat{pages}{\mkpageprefix[bookpagination]{#1}}
 \DeclareFieldFormat{postnote}{\mkpageprefix[pagination][\mknormrange]{#1}}

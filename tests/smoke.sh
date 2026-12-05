@@ -28,8 +28,8 @@ done
 # the Romanian Academy profile against the examples of the norms
 dir="$out/academia"; cp -r "$ROOT/tests/academia" "$dir"
 if "$ROOT/tools/texign-build" "$dir/norme.tex" >"$dir/build.out" 2>&1 \
-   && diff <(pdftotext -raw "$dir/norme.pdf" - | grep -v '^$' | sed -n '/^1 Sabina/,$p') \
-           "$ROOT/tests/academia/expected-notes.txt" >"$dir/diff.out"; then
+   && diff <(pdftotext -raw "$dir/norme.pdf" - | tr -d '\f' | grep -v '^$' | sed -n '/^1 Sabina/,$p') \
+           <(tr -d '\f' <"$ROOT/tests/academia/expected-notes.txt" | grep -v '^$') >"$dir/diff.out"; then
   echo "ok    academia-norms"
 else
   echo "FAIL  academia-norms"; sed 's/^/      /' "$dir/diff.out" "$dir/build.out" | tail -12; fail=1
@@ -37,8 +37,8 @@ fi
 # Romanian alphabetical order in the glossary
 dir="$out/glossary"; cp -r "$ROOT/tests/glossary" "$dir"
 if "$ROOT/tools/texign-build" "$dir/sortare.tex" >"$dir/build.out" 2>&1 \
-   && diff <(pdftotext -raw "$dir/sortare.pdf" - | sed -n '/^Glosar/,$p' | grep -v '^$' | sed '/^[0-9]*$/d') \
-           "$ROOT/tests/glossary/expected.txt" >"$dir/diff.out"; then
+   && diff <(pdftotext -raw "$dir/sortare.pdf" - | tr -d '\f' | sed -n '/^Glosar/,$p' | grep -v '^$' | sed '/^[0-9]*$/d') \
+           <(tr -d '\f' <"$ROOT/tests/glossary/expected.txt" | grep -v '^$') >"$dir/diff.out"; then
   echo "ok    glossary-order"
 else
   echo "FAIL  glossary-order"; sed 's/^/      /' "$dir/diff.out" "$dir/build.out" | tail -12; fail=1

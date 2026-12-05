@@ -2,7 +2,7 @@
 %   \documentclass[lang=ro|en|fr, answers=hide|show|end]{texign-worksheet}
 % Same identity as texign-article; \maketitle adds name, class, date and
 % score fields (the total is added up from the exercises).
-\NeedsTeXFormat{LaTeX2e}[2023-11-01]
+\NeedsTeXFormat{LaTeX2e}[2022-11-01]
 \ProvidesExplClass{texign-worksheet}{2026/11/08}{0.1.0}{Texign worksheet}
 \RequirePackage{texign-options}
 \ProcessKeyOptions[texign]

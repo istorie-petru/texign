@@ -62,7 +62,8 @@ Probably not a fit if:
 ## Try it in 2 minutes
 
 This builds an example from the clone, without installing anything. You need
-a recent **TeX Live** (2024 or newer) with LuaLaTeX, Biber, the IBM Plex
+a recent **TeX Live** (2024 or newer; Debian 12's 2022 also works with IBM Plex Math added from
+IBM's releases) with LuaLaTeX, Biber, the IBM Plex
 fonts and a Java runtime for bib2gls; most full TeX Live installations have
 all of them.
 

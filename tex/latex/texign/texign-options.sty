@@ -1,7 +1,8 @@
 % texign-options.sty — the shared option set. Kept free of fonts and other
 % packages so that classes can read their options before \LoadClass.
-\NeedsTeXFormat{LaTeX2e}[2023-11-01]
+\NeedsTeXFormat{LaTeX2e}[2022-11-01]
 \ProvidesExplPackage{texign-options}{2026/11/05}{0.1.0}{Texign options}
+\RequirePackage{texign-compat}
 
 % ---- options --------------------------------------------------------------
 % Classes pass their options here; documents may also use \texignsetup.

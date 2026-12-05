@@ -4,7 +4,7 @@
 % Structure: \frontmatter \maketitle \tableofcontents ... \mainmatter
 %            \part \chapter \section ... \appendix \chapter ... \backmatter
 % Same identity as texign-article; notes restart with every chapter.
-\NeedsTeXFormat{LaTeX2e}[2023-11-01]
+\NeedsTeXFormat{LaTeX2e}[2022-11-01]
 \ProvidesExplClass{texign-book}{2026/11/06}{0.1.0}{Texign book}
 \RequirePackage{texign-options}
 \ProcessKeyOptions[texign]

@@ -6,6 +6,9 @@ release. The format loosely follows
 
 ## [Unreleased]
 
+- Debian 12's TeX Live (2022) builds every document, once the IBM Plex Math font is added
+  (it is newer than that TeX Live). Romanian months stay lower case there, and the glossary sorts
+  correctly when the build runs without a UTF-8 locale.
 - Margin notes now print on pages without header and footer (title, chapter
   and other `empty` pages), which showed only the note numbers.
 - Timeline dots and connecting lines both use the accent colour.

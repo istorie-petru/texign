@@ -65,7 +65,7 @@ fi
 
 if grep -q 'glsxtr@resource' "$aux/$name.aux" 2>/dev/null; then
   say "3. bib2gls — glossary and abbreviations"
-  if bib2gls --quiet --dir "$aux" "$name" >"$aux/bib2gls.out" 2>&1; then
+  if LC_ALL=C.UTF-8 openout_any=a bib2gls --quiet --dir "$aux" "$name" >"$aux/bib2gls.out" 2>&1; then
     ok "($(cat "$aux"/*.glstex 2>/dev/null | grep -c 'bibglsnew') entries)"
   else
     fail; echo; grep -iE 'error' "$aux/$name.glg" "$aux/bib2gls.out" 2>/dev/null | head -5 | sed 's/^/    /'; exit 1

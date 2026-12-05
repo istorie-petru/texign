@@ -6,6 +6,8 @@ release. The format loosely follows
 
 ## [Unreleased]
 
+- Margin notes now print on pages without header and footer (title, chapter
+  and other `empty` pages), which showed only the note numbers.
 - Timeline dots and connecting lines both use the accent colour.
 - Much more space above and below headings.
 - Long words and URLs: looser line breaking, URLs in notes and bibliography

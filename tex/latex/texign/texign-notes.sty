@@ -218,8 +218,8 @@
     width = \marginparwidth,
     contents = { \texign_if_margin:T { \parbox[t]{\layerwidth}{ \vspace*{0pt} \noindent \__texign_ms_page: } } }
   ]{texign.margin.even}
-\AddLayersToPageStyle{scrheadings}{texign.margin.odd,texign.margin.even}
-\AddLayersToPageStyle{plain.scrheadings}{texign.margin.odd,texign.margin.even}
+% every page style, so title, chapter and other `empty' pages keep their notes
+\AddLayersToPageStyle{@everystyle@}{texign.margin.odd,texign.margin.even}
 
 % ---- \note -------------------------------------------------------------------
 % \g__texign_note_int is the printed number (restarts with every chapter,
